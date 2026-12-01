@@ -16,6 +16,7 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
       - name: Build with Gradle
+        run: chmod +x gradlew
         run: ./gradlew buildAndroid
         env:
           MY_ACTOR: ${{ secrets.MY_ACTOR }}

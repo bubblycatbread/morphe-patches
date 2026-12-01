@@ -16,8 +16,9 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
+          server-id: github
+          settings-path: ${{ github.workspace }}
 
-      # This magical line downloads the missing file automatically!
       - name: Download gradle-wrapper.jar
         run: |
           mkdir -p gradle/wrapper

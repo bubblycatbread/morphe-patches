@@ -1,0 +1,22 @@
+name: Build Patches
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - name: Build with Gradle
+        run: ./gradlew buildAndroid
+        env:
+          MY_ACTOR: ${{ secrets.MY_ACTOR }}
+          MY_TOKEN: ${{ secrets.MY_TOKEN }}

@@ -17,7 +17,8 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
           server-id: github
-          settings-path: ${{ github.workspace }}
+          server-username: MAVEN_USER_HOME
+          server-password: MAVEN_PASSWORD
 
       - name: Download gradle-wrapper.jar
         run: |
@@ -29,5 +30,5 @@ jobs:
           chmod +x gradlew
           ./gradlew buildAndroid
         env:
-          GITHUB_ACTOR: ${{ github.actor }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAVEN_USER_HOME: ${{ secrets.MY_ACTOR }}
+          MAVEN_PASSWORD: ${{ secrets.MY_TOKEN }}

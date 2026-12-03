@@ -8,8 +8,8 @@ pluginManagement {
             name = "GitHubPackages"
             url = uri("https://maven.pkg.github.com/MorpheApp/registry")
             credentials {
-                username = System.getenv("GITHUB_ACTOR")
-                password = System.getenv("GITHUB_TOKEN")
+                username = System.getenv("MAVEN_USER_HOME")
+                password = System.getenv("MAVEN_PASSWORD")
             }
         }
         maven { url = uri("https://jitpack.io") }

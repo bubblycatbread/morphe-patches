@@ -16,10 +16,12 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-          server-id: github
-          server-username: MAVEN_USER_HOME
-          server-password: MAVEN_PASSWORD
 
+      - name: Create gradle.properties with credentials
+        run: |
+          echo "gpr.user=${{ secrets.MY_ACTOR }}" >> gradle.properties
+          echo "gpr.key=${{ secrets.MY_TOKEN }}" >> gradle.properties
+          
       - name: Download gradle-wrapper.jar
         run: |
           mkdir -p gradle/wrapper
@@ -29,6 +31,3 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew buildAndroid
-        env:
-          MAVEN_USER_HOME: ${{ secrets.MY_ACTOR }}
-          MAVEN_PASSWORD: ${{ secrets.MY_TOKEN }}

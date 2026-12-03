@@ -1,3 +1,1 @@
-plugins {
-id("app.morphe.patches")
-}
+alias(libs.plugins.morphe.patches)

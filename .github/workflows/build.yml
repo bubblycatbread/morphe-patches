@@ -17,11 +17,6 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Create gradle.properties with credentials
-        run: |
-          echo "gpr.user=${{ secrets.MY_ACTOR }}" >> gradle.properties
-          echo "gpr.key=${{ secrets.MY_TOKEN }}" >> gradle.properties
-          
       - name: Download gradle-wrapper.jar
         run: |
           mkdir -p gradle/wrapper
@@ -31,3 +26,6 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew buildAndroid
+        env:
+          GITHUB_ACTOR: ${{ secrets.MY_ACTOR }}
+          GITHUB_TOKEN: ${{ secrets.MY_TOKEN }}

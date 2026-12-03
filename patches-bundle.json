@@ -1,7 +1,8 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-01",
+  "description": "Bubblycatbread's custom patches.",
+  "download_url": "https://github.com/bubblycatbread/morphe-patches/releases/tag/v1.0.0",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0",
+  "icon_url": "https://raw.githubusercontent.com/bubblycatbread/morphe-patches/main/patches-bundle.png"
 }

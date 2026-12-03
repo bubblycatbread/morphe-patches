@@ -31,3 +31,5 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew buildAndroid
+        env:
+          MORPHE_SIGNING_KEY: ${{ secrets.MORPHE_SIGNING_KEY }}

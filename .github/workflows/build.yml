@@ -27,5 +27,5 @@ jobs:
           chmod +x gradlew
           ./gradlew buildAndroid
         env:
-          GITHUB_ACTOR: ${{ secrets.MY_ACTOR }}
-          GITHUB_TOKEN: ${{ secrets.MY_TOKEN }}
+          GITHUB_ACTOR: ${{ secrets.GPR_USER }}
+          GITHUB_TOKEN: ${{ secrets.GPR_KEY }}

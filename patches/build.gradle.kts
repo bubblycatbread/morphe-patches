@@ -1,7 +1,3 @@
-plugins {
-    alias(libs.plugins.morphe.patches)
-}
-
 patches {
     about {
         name = "Bubbles' Patches"

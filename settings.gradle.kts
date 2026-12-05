@@ -39,7 +39,18 @@ plugins {
 }
 
 configure<app.morphe.patches.gradle.SettingsExtension> {
+    patches {
+        about {
+            name = "Bubbles' Patches"
+            description = "Patches for apps I like"
+            source = "https://github.com/bubblycatbread/morphe-patches.git"
+            author = "bubblycatbread"
+            contact = "na"
+            website = "https://github.com/bubblycatbread"
+            license = "GPLv3"
+        }
+    }
     extensions {
-        proguardFiles(rootProject.projectDir.resolve("extensions/proguard-rules.pro").toString())
+        proguardFiles(rootProject.projectDir.resolve("extensions/proguard-rules.pro").toPath())
     }
 }

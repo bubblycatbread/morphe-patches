@@ -1,6 +1,5 @@
 patches {
     about {
-        name = "Bubblycatbread Patches"
         name = "Bubbles' Patches"
         description = "Patches for apps I like"
         source = "https://github.com/bubblycatbread/morphe-patches.git"

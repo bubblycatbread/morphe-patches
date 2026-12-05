@@ -69,6 +69,7 @@
       "@semantic-release/github",
       {
         "assets": [
+        "CHANGELOG.md", 
           {
             "path": "patches/build/libs/patches-!(*sources*|*javadoc*).mpp?(.asc)"
           }
